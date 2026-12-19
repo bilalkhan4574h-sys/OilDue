@@ -1,0 +1,6 @@
+{
+  "name": "OilDue",
+  "description": "Workshop management SaaS for car service shops in Pakistan with automated WhatsApp and SMS reminders, customer and vehicle history, invoices, and campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
